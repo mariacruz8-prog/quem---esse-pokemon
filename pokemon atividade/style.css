@@ -1,0 +1,50 @@
+body{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    background-color: rgb(255, 255, 255);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100hv;
+}
+.container{
+    background-color: rgb(64, 130, 218);
+    padding: 30px;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 0 10px rgba(rgb(85, 90, 161), rgb(43, 26, 73), blue, alpha);
+}
+.busca{
+    margin-bottom: 20px;
+}
+input{
+    padding: 10px;
+    width: 200px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+button{
+    padding: 10px 15px;
+    border: none;
+    background-color: rgb(3, 3, 3);
+    color: antiquewhite;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover{
+    background-color: rgb(12, 61, 61);
+}
+.card{
+    background-color:  rgb(135, 175, 228);
+    padding: 20px;
+    border-radius: 10px;
+    width: 250px;
+    margin: auto;
+}
+.card img{
+    width: 120px;
+}
+.silhueta{
+    filter: brightness(0);
+}

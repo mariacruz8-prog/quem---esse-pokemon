@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quem é esse pokémon?</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+    <div class="container">
+
+        <h1>Quem é esse Pokémon?</h1>
+
+        <div class="pesquisa">
+            <input type="text" id="inputPokemon" placeholder="Digite o nome ou ID...">
+            <button id="nRevelar">
+                Revelar
+            </button>
+        </div>
+
+        <div class="card">
+
+            <img id="imgPokemon" 
+            class="silhueta" 
+            scr="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/778.png"
+            alt="Pokemon">
+
+            <h2 id="nomePokemon">????</h2>
+
+            <p>
+                <strong>Tipo:</strong>
+                <span id="tipoPokemon"></span>
+            </p>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
